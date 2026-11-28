@@ -14,4 +14,4 @@ If a single waste entry lists three containers, it still contributes one to the 
 
 ![Yearly Waste report header with the new Thai label จำนวนภาชนะบรรจุ highlighted](v2.0.42/yearly-waste-count-after.jpg)
 
-[Open the Yearly Waste report](https://chemsafe.chula.ac.th/CTWT2026/Report/Waste/WastePerYear)
+[Waste per Year Report](https://chemsafe.chula.ac.th/CTWT2026/Report/Waste/WastePerYear)
