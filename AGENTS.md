@@ -10,14 +10,15 @@ This repository publishes release notes for ChemTrack & WasteTrack.
 
 ## Writing release notes
 
+- Write for application administrators. Focus on what they see, what they can do, and what they need to know to interpret results or change their workflow.
 - Compare the target release with the previous release tag in the application repository. Use commit messages to find candidate changes, then verify the final behavior against the code or running app. Check the tagged contents for changes that were already released under a different commit.
 - Group major changes by workflow. Put smaller user-visible changes in one **Other user-facing changes** list and avoid repeating the highlights.
 - Use the labels people see in the app. Explain what changed, who is affected, and any material conditions or limitations. Include administrative changes when they affect how someone manages the system.
-- Keep internal refactoring and test-only changes out of the release note. Describe deployment status only when it has been verified.
+- Keep commit hashes, build and test details, implementation details, and internal refactoring in the verification work. Describe deployment status only when it has been verified.
 
 ## Screenshots and verification
 
-- Capture major UI changes in the relevant build. Show the control, result, or panel discussed in the note, and use alt text that describes it.
+- Capture major UI changes in the relevant build. Show the control, result, or panel discussed in the note, and use alt text that describes it. For before-and-after images, use reader-facing captions and highlight the specific change.
 - Use sample data or crop out personal information and internal identifiers before publishing. Keep enough surrounding UI for readers to recognize the screen.
 - Use one representative screenshot when multiple reports show the same footnote. Recapture it when the wording changes.
 - Check that every image link resolves and that the screenshots show the behavior described. Keep each release's supporting assets with its note.
