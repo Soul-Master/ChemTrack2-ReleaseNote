@@ -1,6 +1,6 @@
 # ChemTrack & WasteTrack v2.0.42 release notes
 
-## Yearly Waste report
+## Rename the yearly waste count column
 
 In **รายงานของเสียรายปี**, the count column was renamed from **จำนวนครั้งเก็บ** to **จำนวนภาชนะบรรจุ**. The English label is **Number of containers**.
 
