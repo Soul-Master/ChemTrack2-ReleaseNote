@@ -6,6 +6,18 @@ In **Add User** and **Edit User**, select **Internal User** for Chula SSO sign-i
 
 Existing accounts with a Chula SSO ID will become internal accounts when the database update is applied. Users who previously signed in with a Login Name and password on those accounts will need to use Chula SSO.
 
+**Before (v2.0.41)** — Login Name was required for every account. Chula SSO ID was optional, and the password fields appeared at the bottom of the form.
+
+![Previous Add User dialog highlighting both sign-in fields and the password section at the bottom](v2.0.42/user-sign-in-before.png)
+
+**After (v2.0.42), Internal User** — The selected account type shows a required Chula SSO ID.
+
+![Add User dialog highlighting the Internal User choice and the required Chula SSO ID field](v2.0.42/user-sign-in-after-internal.png)
+
+**After (v2.0.42), External User** — The selected account type shows a required Login Name followed by the password fields.
+
+![Add User dialog highlighting the External User choice, the required Login Name, and the password fields immediately below it](v2.0.42/user-sign-in-after-external.png)
+
 [User Management](https://chemsafe.chula.ac.th/CTWT2026/Admin/User)
 
 ## Rename the yearly waste count column

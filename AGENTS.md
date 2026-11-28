@@ -20,7 +20,8 @@ This repository publishes release notes for ChemTrack & WasteTrack.
 
 ## Screenshots and verification
 
-- Capture major UI changes in the relevant build. Show the control, result, or panel discussed in the note, and use alt text that describes it. For before-and-after images, use reader-facing captions and highlight the specific change.
+- For each major change to an existing UI, include a **Before** screenshot from the previous release tag and an **After** screenshot from the target build. Capture the same workflow with comparable sample data, viewport, language, and theme. Include additional **After** screenshots when the change introduces distinct states readers need to see.
+- Highlight the affected control, text, or result in each screenshot without obscuring nearby labels. Give each image a short caption and descriptive alt text that explain what to compare. For a new workflow with no previous screen, show the target build and explain how to reach the workflow.
 - Use sample data or crop out personal information and internal identifiers before publishing. Keep enough surrounding UI for readers to recognize the screen.
 - Use one representative screenshot when multiple reports show the same footnote. Recapture it when the wording changes.
 - Check that every image link resolves and that the screenshots show the behavior described. Keep each release's supporting assets with its note.
