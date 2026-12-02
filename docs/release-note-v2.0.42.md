@@ -36,6 +36,24 @@ If a single waste entry lists three containers, it still contributes one to the 
 
 [Waste per Year Report](https://chemsafe.chula.ac.th/CTWT2026/Report/Waste/WastePerYear)
 
+## Filter reports by Field and Branch
+
+Levels fixed by the account’s access are read-only. For example, a Viewer assigned to one Faculty sees that Faculty already selected and can choose a **Field** in reports that offer it. If the account also has a fixed Field, that Field is already selected. In reports that offer **Branch**, such as **Store Room Report**, Branch appears once a Field is set.
+
+**Before**
+
+In **Store Usage Report**, a Viewer with a fixed Faculty had no Field filter.
+
+![Store Usage Report showing the fixed Faculty with no Field filter](v2.0.42/report-field-filter-before.jpg)
+
+**After**
+
+The Faculty remains fixed, and the Viewer can use Field to narrow the results, totals, and Excel download.
+
+![Store Usage Report highlighting the fixed Faculty and the selectable Field](v2.0.42/report-field-filter-after.jpg)
+
+[Store Usage Report](https://chemsafe.chula.ac.th/CTWT2026/Report/Admin/StoreUsage)
+
 ## Exclude inactive stores from reports
 
 The reports below use each store’s current status. When a store is disabled, its records and activity are excluded from results, including earlier reporting periods, summaries, and Excel exports where available. This can change totals for periods you have already reviewed.
