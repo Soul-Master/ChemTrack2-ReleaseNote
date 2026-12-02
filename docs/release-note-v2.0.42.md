@@ -35,3 +35,36 @@ If a single waste entry lists three containers, it still contributes one to the 
 ![Yearly Waste report header with the new Thai label จำนวนภาชนะบรรจุ highlighted](v2.0.42/yearly-waste-count-after.jpg)
 
 [Waste per Year Report](https://chemsafe.chula.ac.th/CTWT2026/Report/Waste/WastePerYear)
+
+## Exclude inactive stores from reports
+
+The reports below use each store’s current status. When a store is disabled, its records and activity are excluded from results, including earlier reporting periods, summaries, and Excel exports where available. This can change totals for periods you have already reviewed.
+
+**Bottle Report**
+
+- [Current Bottle](https://chemsafe.chula.ac.th/CTWT2026/Report/Bottle/CurrentBottle)
+
+**Hazard Report**
+
+- [GHS State Hazard](https://chemsafe.chula.ac.th/CTWT2026/Report/Hazard/GhsState)
+- [GHS Store Hazard](https://chemsafe.chula.ac.th/CTWT2026/Report/Hazard/GhsStore)
+- [UN Class Store Hazard](https://chemsafe.chula.ac.th/CTWT2026/Report/Hazard/UnClassStore)
+- [UN Class Floor Hazard](https://chemsafe.chula.ac.th/CTWT2026/Report/Hazard/UnClassFloor)
+- [UN Class Room Hazard](https://chemsafe.chula.ac.th/CTWT2026/Report/Hazard/UnClassRoom)
+- [UN Class Building Hazard](https://chemsafe.chula.ac.th/CTWT2026/Report/Hazard/UnClassBuilding)
+- [UN Class Faculty Hazard](https://chemsafe.chula.ac.th/CTWT2026/Report/Hazard/UnClassFaculty)
+
+**Usage Report**
+
+- [Current Chemical Usage](https://chemsafe.chula.ac.th/CTWT2026/Report/Usage/CurrentChemical)
+- [Chemical Usage by Matter State](https://chemsafe.chula.ac.th/CTWT2026/Report/Usage/StoreChemical)
+- [Store Operation](https://chemsafe.chula.ac.th/CTWT2026/Report/Usage/StoreOperation)
+- [Store Staff](https://chemsafe.chula.ac.th/CTWT2026/Report/Usage/StoreStaff)
+
+**Admin Report**
+
+- [Store Usage](https://chemsafe.chula.ac.th/CTWT2026/Report/Admin/StoreUsage)
+- [Faculty Usage](https://chemsafe.chula.ac.th/CTWT2026/Report/Admin/FacultyUsage)
+- [User](https://chemsafe.chula.ac.th/CTWT2026/Report/Admin/User)
+- [Chemical Donation](https://chemsafe.chula.ac.th/CTWT2026/Report/Admin/ChemicalDonation)
+- [Store Room Report](https://chemsafe.chula.ac.th/CTWT2026/Report/Admin/StoreRoom)
