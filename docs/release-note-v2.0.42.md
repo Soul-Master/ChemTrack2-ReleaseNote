@@ -20,6 +20,36 @@ Existing accounts with a Chula SSO ID will become internal accounts when the dat
 
 [User Management](https://chemsafe.chula.ac.th/CTWT2026/Admin/User)
 
+## Update storage and notes for multiple bottles
+
+Lab staff and administrators can select a store they have access to and open **Bulk Update Bottles** from the **Store** menu.
+
+1. In **Update details**, enter at least one value. To change the location, select both **Building** and **Room**, then select **Next**.
+2. In **Select bottles**, enter the code of each active bottle, select **Add bottle** after each code, then select **Next**.
+3. In **Confirm update**, review the values and bottle list, then select **Confirm**.
+
+Blank fields keep each bottle’s existing values. The batch saves only if all selected bottles are still active in the store and any selected destination room is still available.
+
+In **Update details**, the example from เคมีเทคนิค sets only **Building** and **Room**.
+
+![Update details with Building and Room selected and the other fields blank](v2.0.42/bulk-update-bottles-update-details.jpg)
+
+In **Select bottles**, two sample bottles have been added by code.
+
+![Select bottles showing two sample bottles, the Bottle Code field, and the Add bottle button](v2.0.42/bulk-update-bottles-select-bottles.jpg)
+
+In **Confirm update**, review the destination and both bottles before saving.
+
+![Confirm update showing the selected building and room, both bottles, and the Confirm button](v2.0.42/bulk-update-bottles-confirm-update.jpg)
+
+**After**
+
+The app returns to **Manage Bottle** after saving. The two updated rows are selected in this screenshot to show the result.
+
+![Manage Bottle with the two updated sample bottles selected and their latest action times visible](v2.0.42/bulk-update-bottles-manage-bottle.jpg)
+
+[Store](https://chemsafe.chula.ac.th/CTWT2026/Store)
+
 ## Rename the yearly waste count column
 
 In **รายงานของเสียรายปี**, the count column was renamed from **จำนวนครั้งเก็บ** to **จำนวนภาชนะบรรจุ**. The English label is **Number of containers**.
