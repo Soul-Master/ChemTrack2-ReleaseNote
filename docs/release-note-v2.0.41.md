@@ -1,6 +1,6 @@
 # ChemTrack & WasteTrack v2.0.41 release notes
 
-Changes since v2.0.40. Screenshots show the English interface in the local v2.0.41 build with sample data.
+Screenshots show the English interface with sample data.
 
 ## Waste request administration
 
